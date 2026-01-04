@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maaf ya nanaaa pael nikin hubungan kita canggung</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: navy; /* Latar belakang biru laut */
+            color: white;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+            overflow: hidden; /* Agar animasi tidak keluar layar */
+        }
+        h1 {
+            font-size: 2.5em;
+            color: #ffeb3b; /* Warna kuning cerah untuk kontras */
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        .cat {
+            width: 150px;
+            height: 150px;
+            background-image: url('https://i.imgur.com/1b8Z8zL.png'); /* Gambar kucing gratis dari Imgur (ganti jika mau) */
+            background-size: cover;
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite; /* Animasi bouncing */
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-30px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-15px);
+            }
+        }
+        button {
+            background-color: #ffeb3b;
+            color: navy;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #fdd835;
+        }
+    </style>
+</head>
+<body>
+    <h1>Maaf Sayangku 😿</h1>
+    <p>
+        pael tau kemarin pael uda marah marah,maaf ya.Nana mau gak bikin hubungan kita balik normal lagi tanpa ada perselisihan ?
+    </p>
+    <p>
+        nana coba liyat kucing ini ,nana suka kucing soalnya hehe Klik tombol untuk pesan spesial.
+    </p>
+    <button onclick="showMessage()">Klik untuk maafin pael</button>
+    <div class="cat"></div> <!-- Animasi kucing di bawah -->
